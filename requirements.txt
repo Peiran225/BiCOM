@@ -1,0 +1,13 @@
+# Reference environment of the paper experiments: Python 3.9, CUDA 11.3.
+# Install PyTorch from the official CUDA 11.3 wheel index (see README).
+torch==1.12.1
+torchvision==0.13.1
+scikit-learn==1.1.3   # required by the frozen-encoder linear probe
+numpy
+scipy
+librosa
+soundfile
+Pillow
+opencv-python   # imported by the shared baseline module (dataloader/ravdess_v1.py)
+# Optional: experiment tracking (disabled by default, enable with --wandb)
+# wandb

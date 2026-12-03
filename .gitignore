@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environment / local config
+.env
+.env.*
+.envs/
+.venv/
+venv/
+env/
+wandb/
+
+# Experiment outputs / local data
+checkpoint/
+logs/
+data/
+tools/ffmpeg/
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+events.out.tfevents.*
