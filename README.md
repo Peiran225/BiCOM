@@ -228,3 +228,9 @@ Gradient Modulation* (Li et al., ICCV 2023; [paper](https://arxiv.org/abs/2308.0
 MIT license is kept in [`LICENSE`](LICENSE). The Kinetics-Sounds 31-class data package is from
 the IEMF authors (He et al., *Science Advances* 2026; [repository](https://github.com/Brain-Cog-Lab/IEMF)).
 Please cite their work when you use that package.
+
+## License
+
+This repository is released under the [MIT License](LICENSE). The license file keeps the
+original copyright notice of the AGM codebase (© 2023 Hong Li) and adds the copyright of the
+BiCOM authors (© 2026 Haotian Zheng, Chendi Wang, Peiran Yu).
